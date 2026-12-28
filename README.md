@@ -16,7 +16,7 @@ In case of questions not answered here or would like to get in touch, please con
 If you use our script, model or refer to this work please use the following citation:
 
 Author: 
-Sneha Bhansali, Dr. Marianne Espeland Dr. Christoph Mayer, 
+Sneha Bhansali, Dr. Marianne Espeland Dr. Christoph Mayer\
 Leibniz Institute for the Analysis of Biodiversity Change (LIB), Bonn, Germany
 
 
