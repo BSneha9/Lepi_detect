@@ -6,7 +6,28 @@ This repository contains the code and a fine-tuned [YOLOv7](https://github.com/W
 Images were trained on dried museum specimens. Can support the processing of digitized natural history collections.
 
 ## 📷 Example image
-![Alt Text](images/objected_detected_example.jpeg)
+![Alt Text](test_image/objected_detected_example.jpeg)
 
 ## Question
 In case of questions not answered here or would like to get in touch, please contact! 
+
+
+## Cite our work
+If you use our script, model or refer to this work please use the following citation:
+
+Author: 
+Sneha Bhansali, Dr. Marianne Espeland Dr. Christoph Mayer
+Leibniz Institute for the Analysis of Biodiversity Change (LIB), Bonn, Germany
+
+
+```
+@Article{,
+  title = 	,
+  author =    ,
+  journal = 	 ,
+  volume = 	,
+  year = 	 ,
+  doi = 	 ,
+  url = 	 ,
+}
+```
