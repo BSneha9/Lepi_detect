@@ -6,7 +6,7 @@ This repository contains the code and a fine-tuned [YOLOv7](https://github.com/W
 Images were trained on dried museum specimens. Can support the processing of digitized natural history collections.
 
 ## 📷 Example image
-![Alt Text](example_image.jpg)
+![Alt Text](images/objected_detected_example.jpeg)
 
 ## Question
 In case of questions not answered here or would like to get in touch, please contact! 
