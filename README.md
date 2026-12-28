@@ -6,7 +6,7 @@ This repository contains the code and a fine-tuned [YOLOv7](https://github.com/W
 
 
 ## 📷 Example image
-
+![Alt Text](example_image.jpg)
 
 ## Question
 In case of questions not answered here or would like to get in touch, please contact! 
