@@ -22,12 +22,12 @@ Leibniz Institute for the Analysis of Biodiversity Change (LIB), Bonn, Germany
 
 ```
 @Article{,
-  title = 	,
-  author =    ,
-  journal = 	 ,
-  volume = 	,
-  year = 	 ,
-  doi = 	 ,
-  url = 	 ,
+  title = ,
+  author = ,
+  journal = ,
+  volume = ,
+  year = ,
+  doi = ,
+  url = ,
 }
 ```
