@@ -17,7 +17,7 @@ parser.add_argument("DIR", help="Working dir path")
 parser.add_argument("--batch-size", default="16", help="images per batch")
 parser.add_argument("--data", default="data/coco.yaml", help="path to dataset configuration file")
 parser.add_argument("--cfg", default="cfg/training/yolov7.yaml", help="path to model architecture configuration file")
-parser.add_argument("--name", default="yolov7x_try1", help="name of this run")
+parser.add_argument("--name", default="yolov7x_run1", help="name of this run")
 parser.add_argument("--device", default="cpu", help="cpu, or GPU number like 0")
 parser.add_argument("--weights", default="yolov7.pt", help="pretrained weights file")
 
