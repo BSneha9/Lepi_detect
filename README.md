@@ -11,9 +11,6 @@ The `train.py`, `detcet.py`, `hyp.scratch.py.yaml` and `requirements.txt` script
 ## 📷 Example image
 ![Alt Text](test_image/objected_detected_example.jpeg)
 
-## Question
-In case of questions not answered here or would like to get in touch, please contact! 
-
 
 ## Cite our work
 If you use our script, model or refer to this work please use the following citation:
@@ -34,3 +31,6 @@ Leibniz Institute for the Analysis of Biodiversity Change (LIB), Bonn, Germany
   url = ,
 }
 ```
+
+## Question
+In case of questions not answered here or would like to get in touch, please contact! 
