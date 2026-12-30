@@ -9,7 +9,7 @@ The `train.py`, `detcet.py`, `hyp.scratch.py.yaml` and `requirements.txt` script
 
 
 ## 📷 Example image
-![Alt Text](test_image/objected_detected_example.jpeg)
+![Alt Text](test_image/test_img_result.jpg)
 
 
 ## Cite our work
