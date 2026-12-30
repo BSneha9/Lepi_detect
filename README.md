@@ -2,7 +2,7 @@
 Lepidoptera object detection YOLOv7 model trained on custom dataset.
 
 This repository contains the code and a fine-tuned [YOLOv7](https://github.com/WongKinYiu/yolov7) model (Wang et al., 2023) that detects **specimen**, **color cards** and **scale bars** in images.
-Images were trained on dried museum specimens. Can support the processing of digitized natural history collections.
+Images were trained on dried museum specimens of genus *Zygaena*. Can support the processing of digitized natural history collections.
 
 The `train.py`, `detcet.py`, `hyp.scratch.py.yaml` and `requirements.txt` scripts in this repository was from the original [YOLOv7 repository](https://github.com/WongKinYiu/yolov7) (Wang et al., 2023) whele files `custom.yaml`, `yolov7_custom.yaml` were modified from the original.
 
